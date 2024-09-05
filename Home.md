@@ -7,6 +7,9 @@
 * 객체지향 원칙을 준수하여 재사용 가능하고 유지보수에 용이한 코드 구조 설계
 * 테스트 커버리지 90% 이상을 유지하는 단위 테스트 작성으로 안정성 보장
 
+## 기술 스택 결정과 그 이유들
+* [Spring MVC를 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/Spring-MVC%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+
 ## 사용 기술
 - Java 21
 - Spring 6.1.12
