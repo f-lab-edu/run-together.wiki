@@ -14,7 +14,7 @@
 - Java 21
 - Spring 6.1.12
 - SpringBoot 3.3.3
-- Gradle 8.10
+- Gradle 8.8
 
 ## 브랜치 규칙
 Github-flow (Feature Brach Workflow)
