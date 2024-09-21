@@ -41,6 +41,20 @@ Github-flow (Feature Brach Workflow)
 - 짧은 설명: `30자`를 넘지 않도록 간략한 설명을 작성합니다.
 - 본문: 추가적인 설명이 필요할 때 사용하며, `어떻게`보다는 `왜`를 중심으로 작성합니다.
 
+## GitHub Issue 및 PR Label 관리 방법
+Issue와 Pull Request에 Label을 적용하면 작업의 종류, 진행 상태 등을 표시해 프로젝트 관리의 가시성을 높이고자 합니다.
+### 작업 종류별 Label
+ - `feature`: 새로운 기능을 추가하는 작업
+ - `bug`: 버그 수정 작업
+ - `documentation`: 문서 작업이나 문서 업데이트
+ - `test`: 테스트 코드 관련 작업
+ - `refactor`: 코드 리팩토링 작업
+### 상태별 Label
+ - `in progress`: 현재 작업이 진행 중인 상태
+ - `blocked`: 작업이 특정 이유로 중단된 상태
+ - `needs review`: 코드 리뷰가 필요한 상태
+ - `ready for merge`: 병합 준비가 완료된 상태
+
 ## 이슈 템플릿
 ```plattext
 📋 Description
