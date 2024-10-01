@@ -7,19 +7,20 @@
 
 ### 엔드포인트
 ```
-http://run-together.com/neighborhood/{neighborhodID}/verification
+http://run-together.com/neighborhood/verification
 ```
 ### 요청 본문 페이로드
 속성 이름 | 유형 | 설명
 :-- |:--|:--
 latitude | number | 사용자의 현재 위치 위도
 longitude | number | 사용자의 현재 위치 경도
+neighborhoodId | number | 인증을 원하는 동네 ID
 
 ### 요청 예시
 ```
 curl 'http://run-together.com/neighborhood/{neighborhodID}/verification' \
 -H 'Content-Type: application/json' \
---data'{"latitude": 37.5665, "longitude": 126.9780}'
+--data'{"latitude": 37.5665, "longitude": 126.9780, "neighborhoodId": 3294}'
 ```
 
 ### 응답 페이로드
