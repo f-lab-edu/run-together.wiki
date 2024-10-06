@@ -53,7 +53,15 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ### 오류 예시
 ```JSON
 {
-  "error": {
+  "exception": {
+    "code": 400,
+    "reason": "INVALID_PARAMETERS",
+    "message": "요청 파라미터가 올바르지 않습니다."
+  }
+}
+
+{
+  "exception": {
     "code": 422,
     "reason": "VERIFICATION_FAILED",
     "message": "제공된 위치가 동네 경계 내에 있지 않습니다."
