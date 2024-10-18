@@ -75,7 +75,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 {
   "errorCode": "VERIFICATION_FAILED",
   "message": "제공된 위치가 동네 경계 내에 있지 않습니다.",
-  "errors": {
+  "error": {
     "verifyId": "tRcfmLH7o2...",
     "verified": false,
     "verificationTime": "2024-10-16T10:01:00Z"
