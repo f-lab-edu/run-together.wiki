@@ -33,9 +33,15 @@ verificationTime | string | 인증을 수행한 시간
 ### 응답 예시
 ```JSON
 {
-  "verifyId": "tRcfmLH7o2..."
-  "verified": true,
-  "verificationTime": "2024-09-26T15:30:00Z"
+  "data": {
+    "verifyId": "tRcfmLH7o2...",
+    "verified": true,
+    "verificationTime": "2024-10-16T10:01:00Z"
+  },
+  "meta": {
+    "requestId": "abc123",
+    "timestamp": "2024-10-16T10:00:00Z"
+  }
 }
 ```
 ### 오류 코드
@@ -53,24 +59,28 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ### 오류 예시
 ```JSON
 {
-  "exception": {
-    "code": 400,
-    "reason": "INVALID_PARAMETERS",
-    "message": "요청 파라미터가 올바르지 않습니다."
+  "errorCode": "INVALID_PARAMETERS",
+  "message": "요청 파라미터가 올바르지 않습니다.",
+  "meta": {
+    "requestId": "xzy789",
+    "timestamp"" "2024-10-16T10:00:00Z"
   }
 }
 ```
 ```JSON
 {
-  "exception": {
-    "code": 422,
-    "reason": "VERIFICATION_FAILED",
-    "message": "제공된 위치가 동네 경계 내에 있지 않습니다."
-    "metadata": {
+  "errorCode": "VERIFICATION_FAILED",
+  "message": "제공된 위치가 동네 경계 내에 있지 않습니다.",
+  "errors": [
+    {
       "verifyId": "tRcfmLH7o2...",
       "verified": false,
-      "verificationTime": "2024-09-30T14:45:00Z"
+      "verificationTime": "2024-10-16T10:01:00Z"
     }
+  ]
+  "meta": {
+    "requestId": "xzy789",
+    "timestamp"" "2024-10-16T10:00:00Z"
   }
 }
 ```
