@@ -33,6 +33,7 @@ verificationTime | string | 인증을 수행한 시간
 ### 응답 예시
 ```JSON
 {
+  "message": "동네 인증에 성공했습니다."
   "data": {
     "verifyId": "tRcfmLH7o2...",
     "verified": true,
