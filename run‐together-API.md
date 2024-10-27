@@ -100,7 +100,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 
 ### 엔드포인트
 ```
-http://run-together.com/myneighborhood/registration
+http://run-together.com/user-neighborhood
 ```
 ### 요청 본문 페이로드
 속성 이름 | 유형 | 설명
@@ -113,30 +113,8 @@ curl 'http://run-together.com/myneighborhood/registration' \
 -H 'Content-Type: application/json' \
 --data'{"neighborhoodId": 3294}'
 ```
-### 응답 페이로드
-속성 이름 | 유형 | 설명
-:-- |:--|:--
-registrationId | string | 동네 등록 traceID
-registered | boolean | 동네가 성공적으로 등록되었는지 여부
-registrationTime | string | 동네 등록을 수행한 시간
-
-### 응답 예시
-```JSON
-{
-  "message": "동네 등록에 성공했습니다.",
-  "data": {
-    "registrationId": "abc123xyz...",
-    "registered": true,
-    "registrationTime": "2024-10-21T12:00:00Z"
-  },
-  "meta": {
-    "requestId": "req456",
-    "timestamp": "2024-10-21T12:00:00Z"
-  }
-}
-```
-- data: 요청한 정보들을 담아 제공
-- meta: 요청한 정보 외 추가 정보 제공
+### 응답
+**HttpStatus**: 201
 
 ### 오류 코드
 
