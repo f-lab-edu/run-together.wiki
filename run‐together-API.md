@@ -114,7 +114,7 @@ curl 'http://run-together.com/myneighborhood/registration' \
 --data'{"neighborhoodId": 3294}'
 ```
 ### 응답
-**HttpStatus**: 201
+**HttpStatus**: 200
 
 ### 오류 코드
 
