@@ -100,7 +100,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 
 ### 엔드포인트
 ```
-http://run-together.com/user/neighborhood
+http://run-together.com/users/neighborhoods
 ```
 ### 요청 본문 페이로드
 속성 이름 | 유형 | 설명
