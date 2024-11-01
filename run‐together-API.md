@@ -112,6 +112,6 @@ curl 'http://run-together.com/myneighborhood/registration' \
 ```JSON
 {
   "code": "-351",
-  "msg": "내 동네는 최대 2개만 등록할 수 있습니다.",
+  "msg": "내 동네는 최대 2개만 등록할 수 있습니다."
 }
 ```
