@@ -63,7 +63,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ### 오류 예시
 ```JSON
 {
-  "errorCode": "INVALID_PARAMETERS",
+  "code": "INVALID_PARAMETERS",
   "message": "요청 파라미터가 올바르지 않습니다.",
   "meta": {
     "requestId": "xzy789",
@@ -73,7 +73,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ```
 ```JSON
 {
-  "errorCode": "VERIFICATION_FAILED",
+  "code": "VERIFICATION_FAILED",
   "message": "제공된 위치가 동네 경계 내에 있지 않습니다.",
   "error": {
     "verifyId": "tRcfmLH7o2...",
@@ -132,7 +132,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ### 오류 예시
 ```JSON
 {
-  "errorCode": "INVALID_PARAMETERS",
+  "code": "INVALID_PARAMETERS",
   "message": "요청 파라미터가 올바르지 않습니다.",
   "meta": {
     "requestId": "req123",
@@ -142,7 +142,7 @@ HTTP 상태 코드 | 에러 코드 | 에러 메시지
 ```
 ```JSON
 {
-  "errorCode": "REGISTRATION_LIMIT_EXCEEDED",
+  "code": "REGISTRATION_LIMIT_EXCEEDED",
   "message": "최대 2개의 동네만 등록할 수 있습니다.",
   "meta": {
     "requestId": "req789",
