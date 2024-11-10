@@ -9,7 +9,7 @@
 
 ## 기술 스택 결정과 그 이유들
 * [Spring MVC를 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/Spring-MVC%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-* [패키지 구조와 멀티 모듈 구조 중 어떤 것을 선택?](https://github.com/f-lab-edu/run-together/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0%EC%99%80-%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88-%EA%B5%AC%EC%A1%B0-%EC%A4%91-%EC%96%B4%EB%96%A4-%EA%B2%83%EC%9D%84-%EC%84%A0%ED%83%9D%3F)
+* [패키지 구조를 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 * [헥사고날 아키텍처를 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/%ED%97%A5%EC%82%AC%EA%B3%A0%EB%82%A0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 * [MySQL을 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/MySQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 * [Logback을 선택한 이유](https://github.com/f-lab-edu/run-together/wiki/Logback%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
