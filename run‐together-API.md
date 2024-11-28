@@ -108,3 +108,35 @@ curl 'http://run-together.com/myneighborhood/registration' \
   "msg": "내 동네는 최대 2개만 등록할 수 있습니다."
 }
 ```
+
+## 내 동네 삭제
+사용자가 등록한 내 동네를 삭제합니다.
+
+**메서드: DELETE**
+
+### 엔드포인트
+```
+http://run-together.com/users/neighborhoods/{neighborhoodId}
+```
+
+### 요청 예시
+```
+curl 'http://run-together.com/neighborhoods/nbh_32d6b5dd-370a-485a-8612-eee34590d7e6'
+```
+
+### 응답
+**HttpStatus**: 200
+
+### 오류 코드
+| 에러 코드 | 에러 메시지               | HTTP 상태 코드 |
+|-------|----------------------|------------|
+| -301  | 해당 동네를 찾을 수 없습니다.    | 404        |
+| -353  | 내 동네로 등록되지 않은 동네입니다. | 400        |
+
+### 오류 예시
+```JSON
+{
+  "code": "-353",
+  "msg": "내 동네로 등록되지 않은 동네입니다."
+}
+```
